@@ -1,0 +1,31 @@
+# Разрешаем только три файла, необходимые для публикации.
+# Всё остальное (включая скрытые файлы, папки и новые неизвестные файлы) игнорируется.
+/*
+!/.gitignore
+!/README.md
+!/block_bot.js
+
+# Дополнительная явная защита приватных и временных данных.
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.err
+*.pid
+*.tmp
+*.zip
+*.png
+*.webp
+STOP_BLOCK_BOT
+node_modules/
+.cache/
+__pycache__/
+.vscode/
+.idea/
+outputs/
+work/
+scrcpy/
